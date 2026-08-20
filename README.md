@@ -383,6 +383,8 @@ and a powerful UI. [[source]](https://github.com/ZeroK-RTS/Zero-K) **Engine: [Sp
 
 ## Sport games
 
+- **[Neon Pong](https://raw.githack.com/weixiaoa123/pong-game/main/index.html)** - A small, open-source HTML5 Pong game that runs directly in a web browser. [[source]](https://github.com/weixiaoa123/pong-game)
+
 - **[Open Golf](https://mgerdes.github.io/minigolf.html)** - A cross-platform minigolf game written in C. [[source]](https://github.com/mgerdes/Open-Golf)
 
 - **[Pooltool](https://pooltool.readthedocs.io)** - A sandbox billiards game that emphasizes realistic physics. [[source]](https://github.com/ekiefl/pooltool)
